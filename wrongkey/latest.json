@@ -1,0 +1,8 @@
+{
+  "version": "1.20.1",
+  "sha256": "0ad6a5274943e837bf1498f0143ba0a1c7569ca9bb39bcc8555bf386dabf8bb0",
+  "size": 2938320,
+  "sig": "MEYCIQDyFYgT2xsLY8zthPcnc6pEHmdpzCzApDVZA6GU//GrhAIhAKkEzPjx5GKZHg/oSTR5DqjMv+VLzdhOtzeAqnKA/wI0",
+  "key_id": "pk-unknown-2026",
+  "alg": "ecdsa-p256-sha256"
+}
